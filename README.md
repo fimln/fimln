@@ -6,25 +6,6 @@ My name is **Alfi Maulana Akbar**.
 ☁️ My areas of interest include computer vision, local LLMs, cloud-based machine learning deployment, and GNU/Linux system administration.\
 📫 Connect with me: [Website](https://alfi.ai.id/), [Blog](https://blog.alfi.ai.id/), [LinkedIn](https://www.linkedin.com/in/fimln/) and [Instagram](https://www.instagram.com/alfimlnbr/).
 
-### Languages and Tools
-
-<p align="left">
-<a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/google-cloud.svg" alt="Google Cloud" width="40" height="40"/></a>
-<a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/azure.svg" alt="Microsoft Azure" width="40" height="40"/></a>
-<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/aws.svg" alt="AWS" width="40" height="40"/></a>
-<a href="https://www.cloudflare.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/cloudflare.svg" alt="Cloudflare" width="40" height="40"/></a>
-<a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/ubuntu.svg" alt="Ubuntu" width="40" height="40"/></a>
-<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/hermes-agent.svg" alt="Hermes Agent" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/python.svg" alt="Python" width="40" height="40"/></a>
-<a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/jupyter.svg" alt="Jupyter" width="40" height="40"/></a>
-<a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/tensorflow.svg" alt="TensorFlow" width="40" height="40"/></a>
-<a href="https://roboflow.com/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/roboflow-dark.svg" alt="Roboflow" width="40" height="40"/></a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/html5.svg" alt="HTML5" width="40" height="40"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/css3.svg" alt="CSS3" width="40" height="40"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/javascript.svg" alt="JavaScript" width="40" height="40"/></a>
-<a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://alfi.ai.id/assets/icons/rust.svg" alt="Rust" width="40" height="40"/></a>
-</p>
-
 ### GitHub Stats
 
 <p align="left">
